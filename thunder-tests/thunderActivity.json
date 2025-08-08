@@ -1,0 +1,14 @@
+[
+    {
+        "_id": "ac5b2fd4-1f50-43b7-b541-ba7550dfd233",
+        "colId": "history",
+        "containerId": "",
+        "name": "http://localhost:8080/actuator/caches",
+        "url": "http://localhost:8080/fhir/metadata",
+        "method": "GET",
+        "sortNum": 0,
+        "created": "2025-08-06T23:50:59.035Z",
+        "modified": "2025-08-06T23:51:55.156Z",
+        "headers": []
+    }
+]
