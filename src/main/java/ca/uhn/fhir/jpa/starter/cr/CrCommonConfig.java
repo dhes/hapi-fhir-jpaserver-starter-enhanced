@@ -228,4 +228,11 @@ public class CrCommonConfig {
 	public ResourceChangeListenerRegistryInterceptor resourceChangeListenerRegistryInterceptor() {
 		return new ResourceChangeListenerRegistryInterceptor();
 	}
+
+	@Bean
+	public org.opencds.cqf.fhir.utility.client.TerminologyServerClientSettings terminologyServerClientSettings() {
+		// Create default terminology server client settings
+		// This bean was missing when repository proxy was bypassed
+		return new org.opencds.cqf.fhir.utility.client.TerminologyServerClientSettings();
+	}
 }
